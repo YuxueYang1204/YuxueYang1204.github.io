@@ -106,7 +106,7 @@
             {%- assign title = item.title | escape -%}
           {%- endif -%}
           id: "news-{{ title | slugify }}",
-          title: '{{ title | emojify }}',
+          title: '{{ title | replace: "&#39;", "’" | emojify }}',
           description: "{{ item.description | strip_html | strip_newlines | escape }}",
           section: "News",
           {%- unless item.inline -%}
