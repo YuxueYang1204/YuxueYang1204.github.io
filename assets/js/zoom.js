@@ -36,7 +36,7 @@ $(document).ready(function () {
     preview.src = previewUrl;
     try {
       await Promise.all([preview.decode(), opened]);
-    } catch {
+    } catch (error) {
       // Keep the thumbnail if the WebP request fails or is cancelled.
       return;
     }
