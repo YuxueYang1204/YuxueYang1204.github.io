@@ -48,6 +48,18 @@ table.table a {
   }
 }
 
+.news-scroll {
+  max-height: min(60vw, 25.35rem);
+  overflow-y: auto;
+  scrollbar-width: thin;
+
+  // Keep the original five-row footprint and the gap before Publications.
+  @media (min-width: 720px) {
+    max-height: 21.35rem;
+    margin-bottom: 1rem;
+  }
+}
+
 .table-dark {
   background-color: transparent;
   &.table-bordered {
@@ -1111,7 +1123,7 @@ nav[data-toggle="toc"] {
 
 .medium-zoom-overlay,
 .medium-zoom-image--opened {
-  z-index: 999;
+  z-index: 1040; // Above the fixed navbar.
 }
 
 #toc-sidebar {
